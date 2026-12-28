@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
-/* Tengen NES-inspired skin for Tetris Versus */
+/* Tengen NES-inspired skin - now the default/only interface */
 
 body.tengen,
 body.tengen .container {
@@ -28,8 +28,11 @@ body.tengen .win98-titlebar {
     font-size: 0.4rem !important;
 }
 
+/* FIX: use outline instead of border so it doesn't shrink the content box */
 body.tengen .game-board {
-    border: 2px solid #0f0 !important;
+    border: none !important;
+    outline: 2px solid #0f0 !important;
+    outline-offset: -2px;
     box-shadow: 0 0 10px #0f0 !important;
 }
 
