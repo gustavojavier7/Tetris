@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Tengen NES-inspired skin for Tetris Versus */
+
+body.tengen,
+body.tengen .container {
+    background: #000 !important;
+    color: #fff !important;
+}
+
+body.tengen .win98-window,
+body.tengen .win98-client,
+body.tengen .win98-inset,
+body.tengen .game-board,
+body.tengen .next-piece-box,
+body.tengen .stat-card .value,
+body.tengen .timer-box .value,
+body.tengen button {
+    background: #000 !important;
+    color: #fff !important;
+    border-color: #333 !important;
+    box-shadow: none !important;
+}
+
+body.tengen .win98-titlebar {
+    background: linear-gradient(90deg, #111, #222) !important;
+    color: #0f0 !important;
+    font-size: 0.4rem !important;
+}
+
+body.tengen .game-board {
+    border: 2px solid #0f0 !important;
+    box-shadow: 0 0 10px #0f0 !important;
+}
+
+body.tengen .game-grid {
+    background-image:
+        linear-gradient(rgba(0, 255, 0, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 0, 0.08) 1px, transparent 1px) !important;
+}
+
+body.tengen .tetris-area > div,
+body.tengen .tetris-nextpuzzle > div,
+body.tengen .active-block {
+    filter: contrast(1.2) brightness(1.1);
+    outline: 1px solid #000;
+}
+
+body.tengen .stat-card label,
+body.tengen .timer-box label,
+body.tengen .mode-status,
+body.tengen .bot-strategy-indicator {
+    color: #0f0 !important;
+    text-shadow: 0 0 4px #0f0;
+}
+
+body.tengen .btn-primary {
+    background: #0a0 !important;
+    color: #000 !important;
+    border: 2px solid #0f0 !important;
+}
+
+body.tengen .btn-secondary {
+    background: #111 !important;
+    color: #0f0 !important;
+    border: 2px solid #0f0 !important;
+}
+
+body.tengen .garbage-meter {
+    background: #200 !important;
+    border-color: #f00 !important;
+}
+
+body.tengen .game-message {
+    background: #000 !important;
+    color: #0f0 !important;
+    border: 1px solid #0f0 !important;
+}
+
+body.tengen .log-content {
+    color: #0f0 !important;
+    background: #000 !important;
+}
+
+/* Hide some Win98 chrome for cleaner NES look */
+body.tengen .win-btns {
+    display: none !important;
+}
+
+body.tengen .win98-statusbar {
+    color: #0f0 !important;
+    background: #111 !important;
+}
