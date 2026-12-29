@@ -1,88 +1,207 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
-/* Tengen NES-inspired skin - now the default/only interface */
+/* Tengen NES-inspired skin - brighter surfaces, still retro */
+
+body.tengen {
+    --tengen-page: #2f519c;
+    --tengen-panel: #3d64b4;
+    --tengen-inset: #1c3a74;
+    --tengen-board: #152238;
+    --tengen-title-1: #143272;
+    --tengen-title-2: #1d58b0;
+    --tengen-text: #ffffff;
+    --tengen-accent: #e7ff7a;
+    --tengen-muted: #f2f6ff;
+    --tengen-log: #e8ffe6;
+    --tengen-danger: #ffc2c2;
+    --tengen-border: #e8f1ff;
+    --tengen-btn: #3ad14a;
+    --tengen-btn-text: #05210a;
+    --tengen-btn-2: #17356f;
+    --tengen-grid: rgba(186, 230, 255, 0.28);
+    --tengen-ghost: 0.55;
+}
 
 body.tengen,
 body.tengen .container {
-    background: #000 !important;
-    color: #fff !important;
+    background: #2f519c !important;
+    color: #ffffff !important;
 }
 
 body.tengen .win98-window,
-body.tengen .win98-client,
+body.tengen .win98-client {
+    background: #3d64b4 !important;
+    color: #ffffff !important;
+    border-color: #e8f1ff !important;
+    box-shadow: none !important;
+}
+
 body.tengen .win98-inset,
-body.tengen .game-board,
 body.tengen .next-piece-box,
 body.tengen .stat-card .value,
 body.tengen .timer-box .value,
 body.tengen button {
-    background: #000 !important;
-    color: #fff !important;
-    border-color: #333 !important;
+    background: #1c3a74 !important;
+    color: #ffffff !important;
+    border-color: #e8f1ff !important;
     box-shadow: none !important;
 }
 
 body.tengen .win98-titlebar {
-    background: linear-gradient(90deg, #111, #222) !important;
-    color: #0f0 !important;
+    background: linear-gradient(90deg, #143272, #1d58b0) !important;
+    color: #ffffff !important;
     font-size: 0.4rem !important;
 }
 
 /* FIX: use outline instead of border so it doesn't shrink the content box */
 body.tengen .game-board {
+    background: #152238 !important;
     border: none !important;
-    outline: 2px solid #0f0 !important;
+    outline: 2px solid #e8f1ff !important;
     outline-offset: -2px;
-    box-shadow: 0 0 10px #0f0 !important;
+    box-shadow: 0 0 12px rgba(126, 196, 255, 0.7) !important;
 }
 
 body.tengen .game-grid {
     background-image:
-        linear-gradient(rgba(0, 255, 0, 0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 255, 0, 0.08) 1px, transparent 1px) !important;
+        linear-gradient(rgba(186, 230, 255, 0.28) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(186, 230, 255, 0.28) 1px, transparent 1px) !important;
 }
 
 body.tengen .tetris-area > div,
 body.tengen .tetris-nextpuzzle > div,
 body.tengen .active-block {
-    filter: contrast(1.2) brightness(1.1);
-    outline: 1px solid #000;
+    filter: contrast(1.18) brightness(1.16);
+    outline: 1px solid rgba(255, 255, 255, 0.78);
+}
+
+body.tengen .bot-ghost {
+    opacity: 0.55 !important;
+    background-image: url('https://i.imgur.com/GrIgPHU.png') !important;
+    border: none !important;
+    outline: 1px solid #ffffff;
+    filter: brightness(1.25);
+}
+
+body.tengen .active-block.bot-controlled {
+    filter: contrast(1.18) brightness(1.2) drop-shadow(0 0 4px rgba(231, 255, 122, 0.85));
 }
 
 body.tengen .stat-card label,
 body.tengen .timer-box label,
 body.tengen .mode-status,
-body.tengen .bot-strategy-indicator {
-    color: #0f0 !important;
-    text-shadow: 0 0 4px #0f0;
+body.tengen .bot-strategy-indicator,
+body.tengen .bot-settings-header,
+body.tengen .switch-group,
+body.tengen .switch-group label {
+    color: #e7ff7a !important;
+    text-shadow: 0 0 4px rgba(231, 255, 122, 0.45);
 }
 
 body.tengen .btn-primary {
-    background: #0a0 !important;
-    color: #000 !important;
-    border: 2px solid #0f0 !important;
+    background: #3ad14a !important;
+    color: #05210a !important;
+    border: 2px solid #e7ff7a !important;
 }
 
 body.tengen .btn-secondary {
-    background: #111 !important;
-    color: #0f0 !important;
-    border: 2px solid #0f0 !important;
+    background: #17356f !important;
+    color: #e7ff7a !important;
+    border: 2px solid #e7ff7a !important;
+}
+
+body.tengen .switch {
+    background: #1c3a74 !important;
+    box-shadow: none !important;
+    border: 2px solid #e8f1ff !important;
+}
+
+body.tengen .switch::after {
+    background: #f2f6ff !important;
+}
+
+body.tengen .switch.active {
+    background-color: #17356f !important;
+    border-color: #e7ff7a !important;
+}
+
+body.tengen .switch.active::after {
+    background: #3ad14a !important;
 }
 
 body.tengen .garbage-meter {
-    background: #200 !important;
-    border-color: #f00 !important;
+    background: #6a1d2c !important;
+    border-color: #ff8a8a !important;
+}
+
+body.tengen .garbage-meter-line {
+    border-top-color: #ffd0d0 !important;
+    border-bottom-color: #8a2030 !important;
+    background: linear-gradient(90deg, #c4283a, #ff5a5a 55%, #c4283a) !important;
 }
 
 body.tengen .game-message {
-    background: #000 !important;
-    color: #0f0 !important;
-    border: 1px solid #0f0 !important;
+    background: #1c3a74 !important;
+    color: #e7ff7a !important;
+    border: 1px solid #e7ff7a !important;
+}
+
+body.tengen .game-message.idle,
+body.tengen .game-message.active {
+    color: #e7ff7a !important;
+    opacity: 1;
 }
 
 body.tengen .log-content {
-    color: #0f0 !important;
-    background: #000 !important;
+    color: #e8ffe6 !important;
+    background: #1c3a74 !important;
+}
+
+body.tengen .log-entry.solid {
+    border-color: #e8ffe6 !important;
+    color: #e8ffe6 !important;
+}
+
+body.tengen .log-entry.broken {
+    border-color: #ffc2c2 !important;
+    color: #ffc2c2 !important;
+}
+
+body.tengen .placeholder {
+    color: #f2f6ff !important;
+}
+
+body.tengen .bot-strategy.balanced,
+body.tengen .bot-idle {
+    color: #e7ff7a !important;
+    background-color: #1c3a74 !important;
+}
+
+body.tengen .tetris-gameover,
+body.tengen .versus-result {
+    background: #3d64b4 !important;
+    color: #ffffff !important;
+    border: 2px solid #e8f1ff !important;
+    box-shadow: 8px 8px 0 rgba(16, 32, 72, 0.55) !important;
+}
+
+body.tengen .tetris-gameover h2,
+body.tengen .versus-result h2 {
+    color: #ffc2c2 !important;
+}
+
+body.tengen .tetris-gameover .final-score,
+body.tengen .versus-result p {
+    color: #e7ff7a !important;
+}
+
+body.tengen .tetris-gameover::before {
+    background: linear-gradient(90deg, #143272, #1d58b0) !important;
+    color: #ffffff !important;
+}
+
+body.tengen .versus-overlay {
+    background: rgba(21, 34, 56, 0.72) !important;
 }
 
 /* Hide some Win98 chrome for cleaner NES look */
@@ -91,6 +210,6 @@ body.tengen .win-btns {
 }
 
 body.tengen .win98-statusbar {
-    color: #0f0 !important;
-    background: #111 !important;
+    color: #e7ff7a !important;
+    background: #1c3a74 !important;
 }

@@ -96,7 +96,10 @@ function extractVars(css) {
 
 function resolveValue(value, vars) {
   if (!value) return value;
-  return value.replace(/var\((--[a-zA-Z0-9-]+)\)/g, (_, name) => vars[name] || '');
+  return value
+    .replace(/var\((--[a-zA-Z0-9-]+)\)/g, (_, name) => vars[name] || '')
+    .replace(/\s*!important/gi, '')
+    .trim();
 }
 
 function selectorMatches(selector, selectorPart) {
