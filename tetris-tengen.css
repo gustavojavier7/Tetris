@@ -76,11 +76,11 @@ body.tengen .active-block {
 }
 
 body.tengen .bot-ghost {
-    opacity: 0.55 !important;
+    opacity: 0.78 !important;
     background-image: url('https://i.imgur.com/GrIgPHU.png') !important;
     border: none !important;
-    outline: 1px solid #ffffff;
-    filter: brightness(1.25);
+    outline: 2px solid #ffffff;
+    filter: brightness(1.45) saturate(1.25);
 }
 
 body.tengen .active-block.bot-controlled {
@@ -130,8 +130,8 @@ body.tengen .switch.active::after {
 }
 
 body.tengen .garbage-meter {
-    background: #6a1d2c !important;
-    border-color: #ff8a8a !important;
+    background: #8a2a3c !important;
+    border-color: #ffb0b0 !important;
 }
 
 body.tengen .garbage-meter-line {

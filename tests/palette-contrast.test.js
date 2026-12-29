@@ -260,8 +260,8 @@ if (!gridColor || !board) {
 const ghostBodies = [...ruleBodies(baseCss, '.bot-ghost'), ...ruleBodies(tengenCss, '.bot-ghost')];
 const ghostOpacityRaw = propFromBodies(ghostBodies, 'opacity', vars);
 const ghostOpacity = ghostOpacityRaw ? Number(ghostOpacityRaw) : NaN;
-if (!Number.isFinite(ghostOpacity) || ghostOpacity < 0.45) {
-  fail(`ghost poco visible: opacity ${ghostOpacityRaw || 'ausente'} < 0.45`);
+if (!Number.isFinite(ghostOpacity) || ghostOpacity < 0.7) {
+  fail(`ghost poco visible: opacity ${ghostOpacityRaw || 'ausente'} < 0.7`);
 }
 
 const boardBodies = ruleBodies(tengenCss, 'body.tengen .game-board');
